@@ -100,6 +100,7 @@ export default function CoursesPage() {
           </div>
         </div>
       </section>
+      
 
       {/* Classroom Programs */}
       <section id="classroom" className="py-16 bg-white">

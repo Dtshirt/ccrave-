@@ -6,7 +6,16 @@ import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import Link from 'next/link';
 
-const slides = [
+const slides = [  
+  {
+    title: "Join India's Top Engineering Aspirants",
+    subtitle: "Quality education for serious IIT aspirants",
+    description: "From a handful of students to one of Kanpur's leading institutes",
+    bgGradient: "from-purple-600/80 to-pink-600/80",
+    image: "/images/banner/06.jpeg",
+    cta: "Contact Us",
+    url: "/contact"
+  },
   {
     title: "Transform Your IIT-JEE Dreams Into Reality",
     subtitle: "Expert guidance from IET Lucknow alumnus Er. Shravan Katiyar",
@@ -83,7 +92,7 @@ export default function Slider2() {
     }`}
     style={{
       backgroundImage: `url(${slide.image})`, 
-      backgroundSize: 'contain',
+      backgroundSize: '100% 100%',
       backgroundRepeat: 'no-repeat',
       backgroundPosition: 'center',
     }}
